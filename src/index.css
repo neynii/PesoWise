@@ -1,0 +1,138 @@
+:root {
+    --bg: #f4f8f1;
+    --surface: #ffffff;
+    --surface-alt: #e9f2e3;
+    --text: #14231a;
+    --muted: #53665a;
+    --accent: #1f7a34;
+    --accent-strong: #0f4d22;
+    --accent-text: #ffffff;
+    --gold: #f2b01e;
+    --border: #d3e2cc;
+    --danger: #b3261e;
+    --shadow: 0 2px 10px rgba(15, 77, 34, 0.12);
+    --gutter: 24px;
+}
+
+/* Dark theme */
+.app[data-theme="dark"] {
+    --bg: #0a150e;
+    --surface: #12231a;
+    --surface-alt: #0f1d15;
+    --text: #e9f4ec;
+    --muted: #9bb5a3;
+    --accent: #4cc26a;
+    --accent-strong: #8fe3a3;
+    --accent-text: #07150b;
+    --border: #25402e;
+    --danger: #ff8a80;
+    --shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* For wide screens */
+@media (min-width: 1300px) {
+    :root {
+        --gutter: 8%;
+    }
+}
+
+@media (min-width: 1700px) {
+    :root {
+        --gutter: 15%;
+    }
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-padding-top: 72px;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 35px;
+    margin: 0 0 24px;
+    padding-bottom: 6px;
+    display: inline-block;
+    color: var(--accent-strong);
+    border-bottom: 5px solid var(--gold);
+}
+
+h3 {
+    font-size: 19px;
+    margin: 0 0 6px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: var(--accent);
+}
+
+a:focus, button:focus, input:focus, select:focus {
+    outline: 3px solid var(--gold);
+    outline-offset: 2px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    padding: 13px 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+}
+
+th {
+    background-color: var(--accent);
+    color: var(--accent-text);
+}
+
+pre {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--gold);
+    border-radius: 12px;
+    padding: 16px;
+    margin: 0;
+    overflow-x: auto;
+}
+
+label {
+    display: block;
+    margin-top: 14px;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+input, select {
+    width: 100%;
+    padding: 11px 14px;
+    font: inherit;
+    background-color: var(--bg);
+    color: var(--text);
+    border: 2px solid var(--border);
+    border-radius: 12px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid var(--border);
+    margin: 24px 0;
+}
